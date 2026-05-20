@@ -1,0 +1,3 @@
+com.destintrainer.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

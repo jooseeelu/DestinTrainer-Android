@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@color/surface" android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Perfil" android:textColor="@color/gold"
+                android:textSize="20sp" android:textStyle="bold"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:gravity="center"
+            android:padding="28dp" android:background="@color/surface">
+
+            <FrameLayout
+                android:id="@+id/avatarContainer"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:background="@drawable/bg_avatar_border"
+                android:padding="3dp"
+                android:layout_marginBottom="14dp"
+                android:clickable="true"
+                android:focusable="true">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_avatar">
+
+                    <TextView android:id="@+id/tvIniciales"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_gravity="center" android:text="D"
+                        android:textColor="@color/black" android:textSize="34sp" android:textStyle="bold"/>
+
+                    <ImageView android:id="@+id/ivFotoPerfil"
+                        android:layout_width="match_parent" android:layout_height="match_parent"
+                        android:scaleType="centerCrop"
+                        android:visibility="gone"
+                        android:contentDescription="Foto perfil"/>
+                </FrameLayout>
+
+            </FrameLayout>
+
+            <TextView android:id="@+id/tvNombre"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Destin" android:textColor="@color/text_primary"
+                android:textSize="18sp" android:textStyle="bold" android:layout_marginBottom="6dp"
+                android:clickable="true" android:focusable="true"
+                android:drawableEnd="@drawable/ic_edit_small"
+                android:drawablePadding="6dp"/>
+
+            <TextView android:id="@+id/tvEmail"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/text_secondary" android:textSize="13sp"/>
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border"/>
+
+
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="RESUMEN" android:textColor="@color/text_secondary"
+            android:textSize="11sp" android:letterSpacing="0.15"
+            android:layout_marginStart="16dp" android:layout_marginTop="16dp" android:layout_marginBottom="8dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:paddingHorizontal="16dp">
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="72dp"
+                android:layout_weight="1" android:background="@drawable/bg_stat_card"
+                android:layout_marginEnd="6dp" android:orientation="vertical" android:gravity="center">
+                <TextView android:id="@+id/tvTotalReservas" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="--"
+                    android:textColor="@color/gold" android:textSize="22sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Reservas" android:textColor="@color/text_secondary" android:textSize="11sp"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="72dp"
+                android:layout_weight="1" android:background="@drawable/bg_stat_card"
+                android:layout_marginEnd="6dp" android:orientation="vertical" android:gravity="center">
+                <TextView android:id="@+id/tvTotalClientes" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="--"
+                    android:textColor="@color/gold" android:textSize="22sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Clientes" android:textColor="@color/text_secondary" android:textSize="11sp"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="72dp"
+                android:layout_weight="1" android:background="@drawable/bg_stat_card"
+                android:orientation="vertical" android:gravity="center">
+                <TextView android:id="@+id/tvTotalResenas" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="--"
+                    android:textColor="@color/gold" android:textSize="22sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Resenas" android:textColor="@color/text_secondary" android:textSize="11sp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+
+
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="ESTADO DE RESERVAS" android:textColor="@color/text_secondary"
+            android:textSize="11sp" android:letterSpacing="0.15"
+            android:layout_marginStart="16dp" android:layout_marginTop="20dp" android:layout_marginBottom="8dp"/>
+
+        <com.destintrainer.views.GraficaReservasView
+            android:id="@+id/graficaReservas"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginHorizontal="16dp"
+            android:background="@drawable/bg_stat_card"/>
+
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="CLIENTES POR NIVEL" android:textColor="@color/text_secondary"
+            android:textSize="11sp" android:letterSpacing="0.15"
+            android:layout_marginStart="16dp" android:layout_marginTop="20dp" android:layout_marginBottom="8dp"/>
+
+        <com.destintrainer.views.GraficaClientesView
+            android:id="@+id/graficaClientes"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginHorizontal="16dp"
+            android:background="@drawable/bg_stat_card"/>
+
+
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="RESEÑAS POR ESTRELLAS" android:textColor="@color/text_secondary"
+            android:textSize="11sp" android:letterSpacing="0.15"
+            android:layout_marginStart="16dp" android:layout_marginTop="20dp" android:layout_marginBottom="8dp"/>
+
+        <com.destintrainer.views.GraficaResenasView
+            android:id="@+id/graficaResenas"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_marginHorizontal="16dp"
+            android:background="@drawable/bg_stat_card"/>
+
+        <!-- Info -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="INFORMACION" android:textColor="@color/text_secondary"
+            android:textSize="11sp" android:letterSpacing="0.15"
+            android:layout_marginStart="16dp" android:layout_marginTop="20dp" android:layout_marginBottom="8dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@color/card" android:orientation="vertical" android:paddingHorizontal="16dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="48dp"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Aplicacion"
+                    android:textColor="@color/text_primary" android:textSize="14sp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="DestinTrainer v1.0"
+                    android:textColor="@color/text_secondary" android:textSize="13sp"/>
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="48dp"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Web"
+                    android:textColor="@color/text_primary" android:textSize="14sp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="destintrainer.netlify.app"
+                    android:textColor="@color/text_secondary" android:textSize="13sp"/>
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="48dp"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Instagram / TikTok"
+                    android:textColor="@color/text_primary" android:textSize="14sp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="\@destin.trainer"
+                    android:textColor="@color/text_secondary" android:textSize="13sp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+
+
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="DESARROLLADO POR" android:textColor="@color/text_secondary"
+            android:textSize="11sp" android:letterSpacing="0.15"
+            android:layout_marginStart="16dp" android:layout_marginTop="20dp" android:layout_marginBottom="8dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@color/card" android:orientation="vertical"
+            android:paddingHorizontal="16dp" android:paddingVertical="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Jose Luis Yupanqui Zavala"
+                android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold"
+                android:layout_marginBottom="4dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Tecnico Superior en Desarrollo de Aplicaciones Multiplataforma"
+                android:textColor="@color/text_secondary" android:textSize="12sp"
+                android:layout_marginBottom="4dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="FP Euroformac - Madrid - 2026"
+                android:textColor="@color/gold" android:textSize="12sp"/>
+        </LinearLayout>
+
+
+
+        <Button android:id="@+id/btnCerrarSesion"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:layout_marginHorizontal="16dp" android:layout_marginTop="28dp"
+            android:layout_marginBottom="28dp"
+            android:background="@drawable/bg_btn_red"
+            android:text="Cerrar sesion"
+            android:textColor="@color/white" android:textSize="15sp" android:textStyle="bold"/>
+
+    </LinearLayout>
+</ScrollView>

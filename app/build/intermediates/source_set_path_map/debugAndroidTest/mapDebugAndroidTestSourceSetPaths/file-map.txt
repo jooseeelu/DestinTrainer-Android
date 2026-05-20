@@ -1,0 +1,5 @@
+com.destintrainer.test.app-jetified-core-1.6.1-0 C:\Users\Natillas\.gradle\caches\transforms-4\607f484efdb28604c2f953c24cc996db\transformed\jetified-core-1.6.1\res
+com.destintrainer.test.app-androidTest-1 C:\Users\Natillas\Desktop\DestinTrainerApp_v2\DestinTrainerApp\app\build\generated\res\resValues\androidTest\debug
+com.destintrainer.test.app-mergeDebugAndroidTestResources-2 C:\Users\Natillas\Desktop\DestinTrainerApp_v2\DestinTrainerApp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.destintrainer.test.app-mergeDebugAndroidTestResources-3 C:\Users\Natillas\Desktop\DestinTrainerApp_v2\DestinTrainerApp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.destintrainer.test.app-debugAndroidTest-4 C:\Users\Natillas\Desktop\DestinTrainerApp_v2\DestinTrainerApp\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

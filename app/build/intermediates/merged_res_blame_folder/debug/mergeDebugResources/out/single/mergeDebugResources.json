@@ -1,0 +1,278 @@
+[
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_bg_avatar.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\bg_avatar.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_bg_btn_white.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\bg_btn_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_ic_notification.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\ic_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-xxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.destintrainer.app-debug-42:/layout_fragment_perfil.xml.flat",
+        "source": "com.destintrainer.app-main-44:/layout/fragment_perfil.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-hdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_item_notificacion.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\item_notificacion.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_bg_stat_card.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\bg_stat_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_ic_whatsapp.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\ic_whatsapp.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_bg_btn_whatsapp.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\bg_btn_whatsapp.xml"
+    },
+    {
+        "merged": "com.destintrainer.app-debug-42:/layout_item_reserva.xml.flat",
+        "source": "com.destintrainer.app-main-44:/layout/item_reserva.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_bg_btn_dark.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\bg_btn_dark.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_bg_btn_blue.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\bg_btn_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_ic_people.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\ic_people.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_calendar_month_header.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\calendar_month_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_ic_edit_small.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\ic_edit_small.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_fragment_reservas.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\fragment_reservas.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_item_cliente.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\item_cliente.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_fragment_perfil.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\fragment_perfil.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-mdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.destintrainer.app-debug-42:/layout_bottom_sheet_nuevo_cliente.xml.flat",
+        "source": "com.destintrainer.app-main-44:/layout/bottom_sheet_nuevo_cliente.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_item_reserva.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\item_reserva.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-xxxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_bottom_sheet_nueva_reserva.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\bottom_sheet_nueva_reserva.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_fragment_resenas.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\fragment_resenas.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_bg_avatar_border.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\bg_avatar_border.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "com.destintrainer.app-debug-42:/layout_calendar_month_header.xml.flat",
+        "source": "com.destintrainer.app-main-44:/layout/calendar_month_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_bg_btn_red.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\bg_btn_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_bg_btn_green.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\bg_btn_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_spinner_item.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\spinner_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_bottom_sheet_nuevo_cliente.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\bottom_sheet_nuevo_cliente.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_ic_star.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\ic_star.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.destintrainer.app-debug-42:/layout_fragment_reservas.xml.flat",
+        "source": "com.destintrainer.app-main-44:/layout/fragment_reservas.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_calendar_day_layout.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\calendar_day_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_ic_phone.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\ic_phone.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_fragment_clientes.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\fragment_clientes.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_ic_calendar.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\ic_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_spinner_dropdown_item.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\spinner_dropdown_item.xml"
+    },
+    {
+        "merged": "com.destintrainer.app-debug-42:/layout_fragment_clientes.xml.flat",
+        "source": "com.destintrainer.app-main-44:/layout/fragment_clientes.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_bg_btn_gold.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\bg_btn_gold.xml"
+    },
+    {
+        "merged": "com.destintrainer.app-debug-42:/layout_calendar_day_layout.xml.flat",
+        "source": "com.destintrainer.app-main-44:/layout/calendar_day_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_fragment_notificaciones.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\fragment_notificaciones.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_bg_button_gold.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\bg_button_gold.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\color_bottom_nav_colors.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\color\\bottom_nav_colors.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\layout_item_resena.xml.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\layout\\item_resena.xml"
+    },
+    {
+        "merged": "com.destintrainer.app-debug-42:/layout_item_cliente.xml.flat",
+        "source": "com.destintrainer.app-main-44:/layout/item_cliente.xml"
+    },
+    {
+        "merged": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-debug-42:\\mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Natillas\\.gradle\\daemon\\8.7\\com.destintrainer.app-main-44:\\mipmap-xhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.destintrainer.app-debug-42:/layout_bottom_sheet_nueva_reserva.xml.flat",
+        "source": "com.destintrainer.app-main-44:/layout/bottom_sheet_nueva_reserva.xml"
+    }
+]

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/tvDia"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:gravity="center"
+        android:textSize="13sp"
+        android:textColor="@color/text_primary"/>
+
+    <View
+        android:id="@+id/viewPunto"
+        android:layout_width="6dp"
+        android:layout_height="6dp"
+        android:background="@drawable/bg_avatar"
+        android:visibility="gone"/>
+
+</LinearLayout>
